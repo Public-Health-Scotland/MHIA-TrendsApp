@@ -1,3 +1,15 @@
+## Define variables ----
+
+### Publication Date variable ----
+# MUST BE UPDATED EACH TIME WE PUBLISH
+pub_date <- "2026_December"
+
+### min and max fyears ---- 
+# updates max fyear based on pub_date above
+min_fyear <- 1997
+max_fyear <- as.numeric(substr(pub_date,1,4)) - 1
+
+
 ####
 # DATA MANIPULATION ----
 ###
