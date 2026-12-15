@@ -161,7 +161,7 @@ fluidPage(
            p(tags$b(
              "Note: Statistical disclosure control has been applied to protect
              patient confidentiality, with data being rounded to the nearest 5. 
-             Percentages referenced in text under graphs have been rounded to 
+             Percentages  have been rounded to 
              1 decimal place. As a result, the figures presented here may not be 
              additive and may differ to previous sources of information. For 
              more information, please refer to the ",
